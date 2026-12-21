@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20580: SARS-CoV-2 and Influenza Vaccine Co-Administration, Dual-Coverage Dominance, and Immunogenicity Tradeoff",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20580: SARS-CoV-2 & Influenza Vaccine Co-Administration (Stefanizzi, Tafuri, & Bianchi 2022)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "vaccination",
+    "coadministration",
+    "public-health",
+    "hlth-20580"
+  ]
+}
