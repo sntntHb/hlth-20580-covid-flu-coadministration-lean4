@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20580: SARS-CoV-2 and Influenza Vaccine Co-Administration, Dual-Coverage Dominance, and Immunogenicity Tradeoff",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20580: SARS-CoV-2 & Influenza Vaccine Co-Administration (Stefanizzi, Tafuri, & Bianchi 2022)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20580: SARS-CoV-2 and Influenza Vaccine Co-Administration, Dual-Coverage Dominance, and Immunogenicity Tradeoff",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20580</strong> (Pasquale Stefanizzi, Silvio Tafuri, and Francesco Paolo Bianchi, <em>Immunogenicity of third dose of anti-SARS-CoV-2 vaccine co-administered with influenza vaccine: An open question</em>, <em>Human Vaccines &amp; Immunotherapeutics</em>, 2022, DOI: 10.1080/21645515.2022.2094653), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>SARS-CoV-2 and Influenza Vaccine Co-Administration, Dual-Coverage Dominance, and Immunogenicity Tradeoff</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>coadministration_dual_coverage_dominance</code> shows that for cohort scale <code>u1 &gt; 0</code>, raising the rate from <code>r2</code> to <code>c</code> (<code>r2 &lt; c</code>) yields an exact gain of <code>u1(c − r2) &gt; 0</code>; (2) <code>immunogenicity_uptake_tradeoff_threshold</code> (immunogenicity uptake tradeoff threshold) establishes <code>r2 · e &lt; c · a · e ↔ r2 &lt; c · a</code>; (3) <code>clinic_visit_burden_halving</code> (clinic visit burden halving) establishes <code>(1 + 1) · N − N = N ∧ N &lt; (1 + 1) · N</code>; (4) <code>seasonal_respiratory_protection_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · p0 i) &lt; finSum (fun i =&gt; N i · p1 i)</code>). A concrete exact-rational witness <code>covid_flu_coadministration_witness</code> over <code>RatQ</code> verifies <code>c = 9/10, a = 19/20, r2 = 3/5</code> satisfying <code>r2 &lt; c·a ∧ c·a − r2 = 51/200</code>.</p><p>All proofs are machine-checked in <code>CovidFluCoadministrationResolution.lean</code> (1,166 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20580-covid-flu-coadministration-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "coadministration",
     "public-health",
     "hlth-20580"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1080/21645515.2022.2094653",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
